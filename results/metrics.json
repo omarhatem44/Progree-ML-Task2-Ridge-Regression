@@ -1,0 +1,25 @@
+{
+  "task": "Progree ML Task 2: Ridge regression on California Housing",
+  "target": "median_house_value",
+  "n_train": 16512,
+  "n_test": 4128,
+  "random_state": 42,
+  "best_alpha": 25.1189,
+  "cv_5fold": {
+    "rmse_mean": 69235.9,
+    "rmse_sd": 1219.5,
+    "r2_mean": 0.6418,
+    "r2_sd": 0.0081
+  },
+  "train": {
+    "r2": 0.6436,
+    "rmse": 69068.9,
+    "mae": 49903.7
+  },
+  "test": {
+    "r2": 0.6506,
+    "rmse": 67478.6,
+    "mae": 49809.9
+  },
+  "scikit_learn_version": "1.9.1"
+}

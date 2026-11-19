@@ -1,0 +1,4 @@
+model,cv_rmse_mean,cv_rmse_sd,cv_r2_mean,cv_r2_sd,test_rmse,test_r2,test_mae
+Mean baseline,115698.6,1068.2,-0.0003,0.0003,114165.3,-0.0,90806.8
+Linear regression (no penalty),69241.1,1233.2,0.6417,0.0083,67330.2,0.6522,49765.6
+Ridge (alpha = 25.1),69235.9,1219.5,0.6418,0.0081,67478.6,0.6506,49809.9

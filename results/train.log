@@ -1,0 +1,11 @@
+2026-11-19 09:05:18 | INFO | Loaded 20,640 rows x 10 columns from data/housing.csv
+2026-11-19 09:05:18 | INFO | Missing values: total_bedrooms=207
+2026-11-19 09:05:18 | INFO | Split: 16,512 training / 4,128 test rows (stratified by income band, seed 42)
+2026-11-19 09:05:22 | INFO | Grid search: 36 alpha values from 0.001 to 10000, 5-fold CV
+2026-11-19 09:05:22 | INFO | Best alpha = 25.12 | CV RMSE = 69,236 ± 1,220 | CV R2 = 0.6418 ± 0.0081
+2026-11-19 09:05:22 | INFO | Mean baseline                   | CV RMSE   115,699 | test RMSE   114,165 | test R2 -0.0000
+2026-11-19 09:05:22 | INFO | Linear regression (no penalty)  | CV RMSE    69,241 | test RMSE    67,330 | test R2 0.6522
+2026-11-19 09:05:22 | INFO | Ridge (alpha = 25.1)            | CV RMSE    69,236 | test RMSE    67,479 | test R2 0.6506
+2026-11-19 09:05:22 | INFO | Final Ridge, train | R2 = 0.6436 | RMSE = 69,069 | MAE = 49,904
+2026-11-19 09:05:22 | INFO | Final Ridge, test  | R2 = 0.6506 | RMSE = 67,479 | MAE = 49,810
+2026-11-19 09:05:22 | INFO | Saved results/metrics.json, results/model_comparison.csv and models/ridge_pipeline.joblib
